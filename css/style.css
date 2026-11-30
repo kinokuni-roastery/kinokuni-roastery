@@ -1370,3 +1370,5 @@ h1, h2, h3, .about-lead, .page-catch, .bp-catch, .card-kicker, .chooser-a, .hero
 .so-buy .price-kari { margin: 0; }
 .so-buy .so-btn { width: 100%; min-height: 52px; font-size: 16px; }
 @media (max-width: 640px) { .so-buy { padding: 20px 18px 22px; } }
+/* ブレンドページ注記：「焙煎したその日に発送します。」を少し大きく */
+.blend-note .soft-em { font-size: 15.5px; color: var(--ink); }
