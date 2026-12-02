@@ -1403,14 +1403,6 @@ h1, h2, h3, .about-lead, .page-catch, .bp-catch, .card-kicker, .chooser-a, .hero
 .rn-spec dt { font-size: 14px; color: var(--brown); }
 .rn-spec dd { margin: 0; font-size: 15px; }
 .rn-spec-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
-.rn-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
-.rn-step { background: var(--white); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; display: grid; }
-.rn-step .rn-step-photo { margin: 0; border-radius: 0; border-width: 0 0 2px 0; aspect-ratio: 16 / 10; }
-.rn-step-body { padding: 16px 20px 20px; display: grid; gap: 6px; }
-.rn-step-no { margin: 0; font-size: 12px; letter-spacing: .16em; color: var(--brown); font-weight: 700; }
-.rn-step h3 { margin: 0; font-family: var(--font-round); font-size: 18px; color: var(--forest); }
-.rn-step-body p:last-child { margin: 0; font-size: 15px; line-height: 1.85; }
-@media (min-width: 720px) { .rn-steps { grid-template-columns: 1fr 1fr; } }
 .rn-closing { padding-block: 56px 72px; text-align: center; }
 .rn-message { margin: 0 auto; font-family: var(--font-title); font-weight: 600; font-size: clamp(22px, 3.4vw, 30px); line-height: 1.8; color: var(--forest); letter-spacing: .06em; }
 .rn-btns { justify-content: center; margin: 32px auto 0; max-width: 560px; }
