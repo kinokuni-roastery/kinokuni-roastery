@@ -1372,3 +1372,19 @@ h1, h2, h3, .about-lead, .page-catch, .bp-catch, .card-kicker, .chooser-a, .hero
 @media (max-width: 640px) { .so-buy { padding: 20px 18px 22px; } }
 /* ブレンドページ注記：「焙煎したその日に発送します。」を少し大きく */
 .blend-note .soft-em { font-size: 15.5px; color: var(--ink); }
+/* 焙煎のこだわり：「詳しくはこちら」リンク */
+.rc-more { justify-self: start; display: inline-flex; align-items: center; gap: 6px; padding: 10px 20px; border: 1.5px solid var(--forest); border-radius: 999px; color: var(--forest); font-family: var(--font-round); font-size: 15px; text-decoration: none; background: var(--white, #fff); }
+.rc-more:hover { background: var(--forest); color: #fff; }
+/* 焙煎機αNOVOのページ */
+.rn-section { padding-block: 32px 72px; }
+.rn-inner { max-width: 760px; }
+.rn-photo { margin: 0; border-radius: 24px; overflow: hidden; }
+.rn-photo img { display: block; width: 100%; height: auto; }
+.rn-lead { margin: 22px 0 0; font-size: 16px; line-height: 2; }
+.rn-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 18px; }
+.rn-item { background: var(--white, #fff); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; display: grid; gap: 10px; }
+.rn-en { margin: 0; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--brown); font-weight: 700; }
+.rn-title { margin: 0; font-family: var(--font-title); font-weight: 600; font-size: clamp(20px, 2.2vw, 24px); color: var(--forest); line-height: 1.5; }
+.rn-item > p:not(.rn-en) { margin: 0; font-size: 15.5px; line-height: 1.95; }
+.rn-source { margin: 22px 0 0; font-size: 12.5px; color: var(--muted); text-align: center; }
+@media (max-width: 640px) { .rn-item { padding: 20px 18px; } }
