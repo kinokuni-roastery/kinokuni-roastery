@@ -175,7 +175,7 @@ const SINGLE_ORIGINS = [
     altitude: "",
     process: "ウォッシュド（水洗式）",
     variety: "アラビカ種",
-    roast: 3,
+    roast: 2,
     flavor: ["キャラメル", "ナッツ", "ミルクチョコ"],
     comment: "",
     // こんな方におすすめ（きの子の吹き出しで表示されます）
